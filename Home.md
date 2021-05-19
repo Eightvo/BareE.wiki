@@ -7,3 +7,11 @@ A Source First GameDevelopment Framework.
 2. [BareE.EZRender](https://github.com/Eightvo/BareE/wiki/BareE.EZRender) - A collection of RenderUnits ready to be used. 
 3. BareE.Harness - A Simple Demo Game Utilizing the BareE Engine
 
+Copyright Greg Freedline 2021
+Mutli-Licensed.
+
+Publicly available License:
+
+[PolyForm Noncommercial Licenses 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/)
+
+Additional Licenses May be available.
