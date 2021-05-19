@@ -10,6 +10,9 @@ A Source First GameDevelopment Framework.
 Copyright Greg Freedline 2021
 Mutli-Licensed.
 
+
+#legalize
+
 Publicly available License:
 
 [PolyForm Noncommercial Licenses 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/)
