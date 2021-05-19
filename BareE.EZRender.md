@@ -1,12 +1,12 @@
-##BareE.EZRender
+## BareE.EZRender
 
-#Ready To use RenderUnits
+# Ready To use RenderUnits
 
 1. UVNormalShader 
 2. UvNormalBumpShader
 3. ColorNormalShader
 
-#Extensible RenderUnits
+# Extensible RenderUnits
 
 1. VertexOnlyShader
 3. LitVertexOnlyShader
